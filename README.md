@@ -2,7 +2,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Anirudh%20Goswami&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=38" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=First-year+Computer+Science+Engineering+student;Learning+DSA%2C+C%2FC%2B%2B+and+Python;Always+curious%2C+always+tinkering" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=First-year+Computer+Science+Engineering+student;Learning+DSA%2C+C%2FC%2B%2B+and+Python;Always+curious%2C+always+tinkering" alt="Typing SVG" />
 
 ### Tech I'm learning / using
 
